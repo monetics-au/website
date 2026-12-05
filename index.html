@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monetics</title>
+<meta name="description" content="Monetics. Coming soon.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#57544c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#272521" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Monetics">
+<meta property="og:description" content="Coming soon.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23625e53'/%3E%3Cpath d='M9 24V8L16 20 23 8V24' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  @font-face {
+    font-family: "Urbanist";
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: block;
+    src: url("fonts/urbanist-latin.woff2") format("woff2");
+  }
+  :root {
+    --ground-centre: hsl(43 7% 41%);
+    --ground-edge: hsl(43 7% 32%);
+    --text: hsl(0 0% 100%);
+    --text-soft: hsl(40 22% 92%);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground-centre: hsl(40 8% 24%);
+      --ground-edge: hsl(40 8% 14%);
+      --text: hsl(37 15% 93%);
+      --text-soft: hsl(40 10% 80%);
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { height: 100%; background: var(--ground-edge); }
+  body {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    grid-template-rows: 1fr auto;
+    color: var(--text);
+    background: radial-gradient(ellipse 70% 60% at 50% 40%, var(--ground-centre) 0%, var(--ground-edge) 100%) fixed, var(--ground-edge);
+    font-family: "Urbanist", system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 24px 16px;
+    text-align: center;
+  }
+  .mark {
+    width: min(clamp(84px, 13vw, 124px), 26vh);
+    width: min(clamp(84px, 13vw, 124px), 26svh);
+    height: auto;
+    overflow: visible;
+  }
+  .mark path {
+    fill: none;
+    stroke: var(--text);
+    stroke-width: 3px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+  h1 {
+    margin-top: clamp(24px, 4vw, 40px);
+    font-size: min(clamp(3rem, 10vw, 5.25rem), 18vw);
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+  }
+  .soon {
+    margin-top: clamp(20px, 3vw, 30px);
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    text-indent: 0.24em;
+    text-transform: uppercase;
+  }
+  footer {
+    padding: 24px;
+    text-align: center;
+    font-size: 0.8125rem;
+    letter-spacing: 0.04em;
+    color: var(--text-soft);
+  }
+</style>
+</head>
+<body>
+<main>
+  <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M18 90V10L50 70 82 10V90"/></svg>
+  <h1>Monetics</h1>
+  <p class="soon">Coming soon</p>
+</main>
+<footer>&copy; 2026 Monetics</footer>
+</body>
+</html>
